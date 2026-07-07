@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "leo-memory"
+version = "0.1.0"
+description = "Local memory system for storing and retrieving AI chat history"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+leo-memory = "leo_memory.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/leo_memory"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/leo_memory", "examples", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

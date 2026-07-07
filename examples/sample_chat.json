@@ -1,0 +1,22 @@
+{
+  "title": "搭建记忆系统",
+  "source": "cursor",
+  "external_id": "demo-conversation-001",
+  "messages": [
+    {
+      "role": "user",
+      "content": "我想搭建一套记忆系统，用于处理和存储我和你的聊天",
+      "timestamp": "2026-07-07T19:55:00+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "可以基于 SQLite + FTS5 做本地存储，并分层提取摘要、话题和用户偏好。",
+      "timestamp": "2026-07-07T19:55:30+00:00"
+    },
+    {
+      "role": "user",
+      "content": "我希望总是用中文回复，并且回复要简洁一些。",
+      "timestamp": "2026-07-07T19:56:00+00:00"
+    }
+  ]
+}
